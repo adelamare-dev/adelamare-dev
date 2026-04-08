@@ -14,7 +14,7 @@
 
 `TypeScript` `Node.js` `React` `Vite` `Vue.js` `Next.js`
 `Solidity` `Hardhat` `Chainlink` `OpenZeppelin` `Wagmi v2` `Viem`
-`Claude API` `Mistral API` `OpenAI API` `HuggingFace` `Openrouter` `Groq`
+`Claude API` `Mistral API` `Docker` `OpenAI API` `HuggingFace` `Openrouter` `Groq`
 
 ## 📫 Contact
 
