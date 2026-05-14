@@ -18,4 +18,4 @@
 
 ## 📫 Contact
 
-[Portfolio](https://blockchain-cie.com) · [LinkedIn](https://linkedin.com/in/adelamare-blockchain) · [X](https://x.com/blockchain_cie)
+[Portfolio](https://blockchain-cie.com) · [LinkedIn](https://linkedin.com/in/adelamare) · [X](https://x.com/blockchain_cie)
