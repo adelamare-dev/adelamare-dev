@@ -7,7 +7,7 @@
 
 ## 🚀 Featured Projects
 
-- **[OCTAVE](https://octave-space.com)** — Space-data-enabled & blockchain traceability system for the global organic cotton supply chain
+- **[OCTAVE — ESA feasibility study](https://github.com/adelamare-dev/octave-esa-study)** — 10 months of engineering on a space-data + blockchain traceability platform (see also the [live dashboard](https://dashboard.octave-space.com/))
 - **[Celestical Nanobot](https://celestical.eu)** — AI Agent Openclaw-like for Celestical
 
 ## 🛠️ Stack
