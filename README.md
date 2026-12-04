@@ -8,11 +8,11 @@ How I work: the model orchestrates, the code serves the figures, a human approve
 
 ### 1. Pharma-shortage — private, case study in preparation
 
-Agentic workflow for drug-shortage handling: versioned BDPM → European Pharmacopoeia substance–monograph mapping with human validation. Pharmaceutical domain knowledge applied to data engineering — the problem a generalist can't spec without a translator.
+Agentic workflow for drug-shortage handling: versioned BDPM → European Pharmacopoeia substance–monograph mapping with human validation. Pharmaceutical domain knowledge applied to data engineering — the problem a generalist can't spec without a translator. Mapping benchmark in preparation.
 
 ### 2. [OCTAVE — ESA Space Solutions feasibility study](https://github.com/adelamare-dev/octave-esa-study)
 
-Engineering on organic-cotton traceability, November 2025 – September 2026: Solidity mass-balance ledger, geospatial data pipeline (Sentinel-2, AquaCrop), FastAPI + PostGIS backend, React/Leaflet dashboard. Consortium led by FFBS GmbH; PoCs in India and the US. [Live dashboard](https://dashboard.octave-space.com/)
+Eleven months of engineering on organic-cotton traceability (October 2025 – August 2026): built the Solidity mass-balance ledger, the geospatial data pipeline (Sentinel-2, AquaCrop), the FastAPI + PostGIS backend and the React/Leaflet dashboard. Consortium led by FFBS GmbH; PoCs in India and the US. [Live dashboard](https://dashboard.octave-space.com/)
 
 ### 3. [Deep Agents Finance ERP](https://github.com/adelamare-dev/showcase-deep-agents-finance-erp)
 
@@ -24,7 +24,11 @@ Agentic document intelligence: PDF extraction to structured data to generative U
 
 ### 5. [Celestical Nanobot](https://celestical.eu)
 
-AI agent (OpenClaw-like) built for Celestical.
+Production-grade containerised AI agents built for Celestical (private repo): OpenClaw-based nanobot stacks for Telegram, Matrix and WhatsApp, each independently deployable via Docker Compose.
+
+## Engagements
+
+Fixed-scope AI diagnostics and measured POCs for health & pharma software teams — verifiable assistants with traced sources, human approval and published results.
 
 ## Stack
 
