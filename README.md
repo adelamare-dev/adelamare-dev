@@ -1,21 +1,35 @@
-# 👋 Antoine Delamare — AI-Agentic Architect & Web3 Strategist
+# Antoine Delamare — AI Application Engineer
 
-🔗 Building at the intersection of AI Agents and Blockchain.
-🧠 1.5+ years integrating agentic AI into full-stack development.
-💊 10+ years-background as pharmacist.
-⛓️ RS5000-certified Blockchain Developer (Solidity, Hardhat, Chainlink).
+Agentic AI applications that stay reliable on the numbers, for health & pharma and regulated B2B workflows. PharmD — 9 years in community pharmacy (2014–2023). Software developer since 2023, agentic AI engineering since late 2025.
 
-## 🚀 Featured Projects
+How I work: the model orchestrates, the code serves the figures, a human approves what matters.
 
-- **[OCTAVE — ESA feasibility study](https://github.com/adelamare-dev/octave-esa-study)** — 10 months of engineering on a space-data + blockchain traceability platform (see also the [live dashboard](https://dashboard.octave-space.com/))
-- **[Celestical Nanobot](https://celestical.eu)** — AI Agent Openclaw-like for Celestical
+## Featured
 
-## 🛠️ Stack
+### 1. Pharma-shortage — private, case study in preparation
 
-`TypeScript` `Node.js` `React` `Vite` `Vue.js` `Next.js`
-`Solidity` `Hardhat` `Chainlink` `OpenZeppelin` `Wagmi v2` `Viem`
-`Claude API` `Mistral API` `Docker` `OpenAI API` `HuggingFace` `Openrouter` `Groq`
+Agentic workflow for drug-shortage handling: versioned BDPM → European Pharmacopoeia substance–monograph mapping with human validation. Pharmaceutical domain knowledge applied to data engineering — the problem a generalist can't spec without a translator.
 
-## 📫 Contact
+### 2. [OCTAVE — ESA Space Solutions feasibility study](https://github.com/adelamare-dev/octave-esa-study)
 
-[Portfolio](https://blockchain-cie.com) · [LinkedIn](https://linkedin.com/in/adelamare) · [X](https://x.com/adelamare_dev)
+Engineering on organic-cotton traceability, November 2025 – September 2026: Solidity mass-balance ledger, geospatial data pipeline (Sentinel-2, AquaCrop), FastAPI + PostGIS backend, React/Leaflet dashboard. Consortium led by FFBS GmbH; PoCs in India and the US. [Live dashboard](https://dashboard.octave-space.com/)
+
+### 3. [Deep Agents Finance ERP](https://github.com/adelamare-dev/showcase-deep-agents-finance-erp)
+
+Extended standalone fork of the CopilotKit showcase: multi-agent orchestration you can watch live, real human-in-the-loop approvals on payments and restocking, a figure guard that badges any number the model can't source from ERP data, dated live measurements (54/54 runs on 18 scenarios).
+
+### 4. [A2UI PDF Analyst](https://github.com/adelamare-dev/showcase-ai-agents-pdf-analyst)
+
+Agentic document intelligence: PDF extraction to structured data to generative UI, with a fixed-vs-dynamic schema comparison and anti-exfiltration defenses.
+
+### 5. [Celestical Nanobot](https://celestical.eu)
+
+AI agent (OpenClaw-like) built for Celestical.
+
+## Stack
+
+`TypeScript` `Next.js` `React` `Node.js` · `Python` `FastAPI` `LangGraph` `deepagents` `CopilotKit` `AG-UI` · `Mistral` `Claude API` `OpenAI API` · `PostgreSQL` `Docker` · `Solidity` `Hardhat` `Chainlink` `Viem` `Wagmi` (secondary — traceability, RS5000-certified)
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/adelamare) · [Malt](https://www.malt.fr/profile/antoinedelamare) · [Book a quick call](https://calendly.com/antoine-delamare/quick-call/) · [Portfolio](https://blockchain-cie.com) · [X](https://x.com/adelamare_dev)
